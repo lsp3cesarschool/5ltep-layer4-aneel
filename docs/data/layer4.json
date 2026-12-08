@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T01:49:50.189696+00:00",
+ "generated_at": "2026-12-08T18:05:49.993148+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-aneel",
  "portal": {
@@ -61,6 +61,14 @@
   "max_gap_hours_30d": 610.8,
   "distinct_snapshots": 96,
   "failures": [
+   {
+    "run_id": 48125986746,
+    "when": "2026-12-08T18:05:27+00:00",
+    "category": "network",
+    "detail": "SSLError (dadosabertos.aneel.gov.br)",
+    "step": "Run monitoring cycle",
+    "source": "cycle"
+   },
    {
     "run_id": 47774949692,
     "when": "2026-12-07T07:49:37+00:00",
@@ -527,7 +535,7 @@
    }
   ],
   "failures_by_category": {
-   "network": 55,
+   "network": 56,
    "unknown": 3
   },
   "unread_last_cycle": []
