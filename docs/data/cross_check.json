@@ -1,11 +1,11 @@
 {
  "status": "PENDING",
- "checked_at": "2026-12-18T09:59:00.138000+00:00",
- "duration_seconds": 231.52,
+ "checked_at": "2026-12-19T09:31:58.668330+00:00",
+ "duration_seconds": 118.68,
  "portal_url": "https://dadosabertos.aneel.gov.br",
- "snapshot_run_id": "20261218T050258Z",
- "snapshot_file": "snapshot_20261218T050258Z.json",
- "snapshot_age_hours": 4.93,
+ "snapshot_run_id": "20261219T045517Z",
+ "snapshot_file": "snapshot_20261219T045517Z.json",
+ "snapshot_age_hours": 4.61,
  "monitor_tolerance_hours": 7,
  "coverage_ratio": 1.0,
  "min_coverage_ratio": 0.9,
@@ -20,37 +20,37 @@
   {
    "id": "613e6b74-1a4b-4c48-a231-096815e96bd5",
    "name": "componentes-tarifarias",
-   "snapshot_metadata_modified": "2026-12-17T05:34:44.768646",
-   "live_metadata_modified": "2026-12-18T05:34:59.857125",
+   "snapshot_metadata_modified": "2026-12-18T05:34:59.857125",
+   "live_metadata_modified": "2026-12-19T05:46:28.504760",
    "snapshot_num_resources": 31,
    "live_num_resources": 31
   },
   {
    "id": "5e0fafd2-21b9-4d5b-b622-40438d40aba2",
    "name": "relacao-de-empreendimentos-de-geracao-distribuida",
-   "snapshot_metadata_modified": "2026-12-17T07:03:58.635503",
-   "live_metadata_modified": "2026-12-18T07:49:55.058969",
+   "snapshot_metadata_modified": "2026-12-18T07:49:55.058969",
+   "live_metadata_modified": "2026-12-19T06:46:52.681947",
    "snapshot_num_resources": 12,
    "live_num_resources": 12
   },
   {
    "id": "da3d8da5-bdc0-471a-b57e-09e49f557c9a",
    "name": "sigec-sistema-de-gestao-de-creditos",
-   "snapshot_metadata_modified": "2026-12-18T04:22:39.259970",
-   "live_metadata_modified": "2026-12-18T05:31:34.142162",
+   "snapshot_metadata_modified": "2026-12-19T04:20:34.797382",
+   "live_metadata_modified": "2026-12-19T05:30:36.378956",
    "snapshot_num_resources": 5,
    "live_num_resources": 5
   },
   {
    "id": "beefe870-7452-4830-a7b0-6611e3d5eff6",
    "name": "sistema-de-gestao-da-transmissao-siget",
-   "snapshot_metadata_modified": "2026-12-17T10:52:05.280154",
-   "live_metadata_modified": "2026-12-18T06:26:55.727680",
+   "snapshot_metadata_modified": "2026-12-18T10:51:37.075147",
+   "live_metadata_modified": "2026-12-19T06:28:51.232883",
    "snapshot_num_resources": 35,
    "live_num_resources": 35
   }
  ],
  "errors": [],
- "sentence": "⏳ **Cross-check pending** — last verified 2026-12-18 09:59 UTC. 4 divergence(s) detected; next monitor run will reconcile (snapshot age 4.9h ≤ 7h tolerance).",
- "sentence_pt": "⏳ **Verificação cruzada pendente** — última verificação em 2026-12-18 09:59 UTC. 4 divergência(s) detectada(s); a próxima execução do monitoramento vai reconciliá-las (snapshot com 4,9 h ≤ tolerância de 7 h)."
+ "sentence": "⏳ **Cross-check pending** — last verified 2026-12-19 09:31 UTC. 4 divergence(s) detected; next monitor run will reconcile (snapshot age 4.6h ≤ 7h tolerance).",
+ "sentence_pt": "⏳ **Verificação cruzada pendente** — última verificação em 2026-12-19 09:31 UTC. 4 divergência(s) detectada(s); a próxima execução do monitoramento vai reconciliá-las (snapshot com 4,6 h ≤ tolerância de 7 h)."
 }
