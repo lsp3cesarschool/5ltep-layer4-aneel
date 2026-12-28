@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
  "label": "cross-check",
- "message": "pending: 6 divergence(s) · 2026-12-27",
- "color": "yellow"
+ "message": "stale: 12 divergence(s) · 2026-12-28",
+ "color": "orange"
 }
