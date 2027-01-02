@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-02T05:52:59.543977+00:00",
+ "generated_at": "2027-01-02T13:29:24.855565+00:00",
  "toolkit_version": "1.1.0",
  "repository": "lsp3cesarschool/5ltep-layer4-aneel",
  "portal": {
@@ -84,6 +84,14 @@
   "max_gap_hours_30d": 26.3,
   "distinct_snapshots": 148,
   "failures": [
+   {
+    "run_id": 53303904633,
+    "when": "2027-01-02T13:28:43+00:00",
+    "category": "network",
+    "detail": "ConnectTimeout (dadosabertos.aneel.gov.br)",
+    "step": "Run monitoring cycle",
+    "source": "cycle"
+   },
    {
     "run_id": 53256566531,
     "when": "2027-01-02T05:52:18+00:00",
@@ -622,7 +630,7 @@
    }
   ],
   "failures_by_category": {
-   "network": 64,
+   "network": 65,
    "unknown": 3
   },
   "unread_last_cycle": []
